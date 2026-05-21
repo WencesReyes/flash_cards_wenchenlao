@@ -1,0 +1,98 @@
+@if (loading()) {
+  <div class="empty-state">Preparing study session...</div>
+} @else if (deck(); as deck) {
+  <section class="page-header">
+    <div>
+      <p class="eyebrow">{{ deck.name }}</p>
+      <h1 class="page-title">Study session</h1>
+    </div>
+
+    <div class="toolbar">
+      <p-selectbutton
+        [ngModel]="speech.accent()"
+        (ngModelChange)="speech.setAccent($event)"
+        [options]="accentOptions"
+        optionLabel="label"
+        optionValue="value"
+        ariaLabel="Voice accent"
+      />
+      <p-button label="Exit" icon="pi pi-times" severity="secondary" [routerLink]="['/decks', deck.id]" />
+    </div>
+  </section>
+
+  @if (activeCard(); as card) {
+    <section class="study-wrap">
+      <div class="flashcard-stage">
+        <article class="flashcard" [class.is-flipped]="flipped()" (click)="toggleFlip()" tabindex="0">
+          <div class="flashcard-inner">
+            <div class="flashcard-face">
+              <div class="meta-row">
+                <p-tag [value]="card.category" />
+                <p-tag [value]="card.type" severity="secondary" />
+              </div>
+              <div>
+                <img class="card-image" [src]="card.imageUrl" [alt]="card.description">
+                <p class="prompt-text">{{ card.description }}</p>
+              </div>
+              <div class="toolbar">
+                <p-button icon="pi pi-volume-up" label="Description" severity="secondary" (click)="speakDescription($event, card)" />
+              </div>
+            </div>
+
+            <div class="flashcard-face flashcard-back">
+              <div class="meta-row">
+                <p-tag [value]="card.progress.difficulty ?? 'NEW'" />
+              </div>
+              <div>
+                <h2 class="answer-word">{{ card.phrase }}</h2>
+                <p class="example">{{ card.example }}</p>
+                @if (showSpanish()) {
+                  <p class="text-muted">{{ card.spanish }}</p>
+                }
+              </div>
+              <div class="toolbar">
+                <p-button icon="pi pi-volume-up" label="Word" severity="secondary" (click)="speakWord($event, card)" />
+                <p-button icon="pi pi-language" label="Spanish" severity="secondary" (click)="toggleSpanish($event)" />
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <aside class="study-side">
+        <div class="panel">
+          <h2 class="deck-title">{{ cardIndex() + 1 }} / {{ studyCards().length }}</h2>
+          <p class="text-muted">Click the card to flip it. Choose how well you remembered it after seeing the answer.</p>
+        </div>
+
+        <div class="panel">
+          <h2 class="deck-title">Recall quality</h2>
+          <div class="difficulty-buttons">
+            <p-button label="Easy" icon="pi pi-check-circle" severity="success" (click)="chooseDifficulty('EASY')" />
+            <p-button label="More or less" icon="pi pi-minus-circle" severity="warn" (click)="chooseDifficulty('MEDIUM')" />
+            <p-button label="Hard" icon="pi pi-refresh" severity="danger" (click)="chooseDifficulty('HARD')" />
+          </div>
+        </div>
+      </aside>
+    </section>
+  } @else {
+    <div class="empty-state">
+      <h2 class="deck-title">Nothing due right now</h2>
+      <p class="text-muted">This deck has no cards scheduled for today.</p>
+      <p-button label="See summary" icon="pi pi-chart-bar" [routerLink]="['/decks', deck.id, 'summary']" />
+    </div>
+  }
+
+  <p-dialog
+    header="Deck memorized"
+    [visible]="showCompleteModal()"
+    [modal]="true"
+    [closable]="false"
+    styleClass="completion-dialog"
+  >
+    <p>You have memorized every card in the {{ deck.category }} deck.</p>
+    <ng-template pTemplate="footer">
+      <p-button label="View summary" icon="pi pi-arrow-right" (click)="finishDeck()" />
+    </ng-template>
+  </p-dialog>
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Luggage at an airport</title>
+  <desc id="desc">Two suitcases beside a boarding gate window.</desc>
+  <rect width="900" height="600" fill="#f4f7fb"/>
+  <rect x="0" y="390" width="900" height="210" fill="#dfe7ef"/>
+  <rect x="80" y="70" width="740" height="290" rx="18" fill="#c9d9e8"/>
+  <path d="M110 332h680M225 70v290M450 70v290M675 70v290" stroke="#ffffff" stroke-width="10" opacity=".75"/>
+  <path d="M80 360l170-130 120 92 128-116 170 154" fill="none" stroke="#7ea3c3" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="698" cy="122" r="42" fill="#f2b84b"/>
+  <rect x="255" y="215" width="185" height="260" rx="22" fill="#167a72"/>
+  <rect x="495" y="175" width="155" height="300" rx="20" fill="#334155"/>
+  <path d="M312 215v-34c0-24 19-43 43-43h4c24 0 43 19 43 43v34" fill="none" stroke="#334155" stroke-width="18" stroke-linecap="round"/>
+  <path d="M535 175v-30c0-20 16-36 36-36h3c20 0 36 16 36 36v30" fill="none" stroke="#167a72" stroke-width="16" stroke-linecap="round"/>
+  <path d="M302 265h91M302 318h91M302 371h91M532 235h82M532 292h82M532 349h82" stroke="#ffffff" stroke-width="13" stroke-linecap="round" opacity=".82"/>
+  <circle cx="300" cy="495" r="21" fill="#1f2937"/>
+  <circle cx="398" cy="495" r="21" fill="#1f2937"/>
+  <circle cx="528" cy="495" r="19" fill="#1f2937"/>
+  <circle cx="617" cy="495" r="19" fill="#1f2937"/>
+</svg>

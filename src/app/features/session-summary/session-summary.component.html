@@ -1,0 +1,32 @@
+@if (deck(); as deck) {
+  <section class="page-header">
+    <div>
+      <p class="eyebrow">{{ deck.name }}</p>
+      <h1 class="page-title">Session summary</h1>
+      <p class="lede">Your recall choices updated the SM-2 schedule and were saved to SQLite.</p>
+    </div>
+    <div class="toolbar">
+      <p-button label="Study again" icon="pi pi-refresh" [routerLink]="['/decks', deck.id, 'study']" />
+      <p-button label="Decks" icon="pi pi-list" severity="secondary" routerLink="/" />
+    </div>
+  </section>
+
+  <section class="summary-grid">
+    <div class="metric">
+      <span class="metric-value">{{ summary().reviewed }}</span>
+      <span class="metric-label">Reviewed</span>
+    </div>
+    <div class="metric">
+      <span class="metric-value">{{ summary().easy }}</span>
+      <span class="metric-label">Easy</span>
+    </div>
+    <div class="metric">
+      <span class="metric-value">{{ summary().medium }}</span>
+      <span class="metric-label">More or less</span>
+    </div>
+    <div class="metric">
+      <span class="metric-value">{{ summary().hard }}</span>
+      <span class="metric-label">Hard</span>
+    </div>
+  </section>
+}

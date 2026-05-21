@@ -1,0 +1,642 @@
+[
+  {
+    "id": "travel-vocabulary",
+    "name": "Travel Essentials",
+    "category": "Travel",
+    "type": "Vocabulary",
+    "complexity": "A2-B1",
+    "description": "Words for airports, hotels, routes, and practical travel situations.",
+    "cards": [
+      {
+        "id": "travel-vocab-itinerary",
+        "phrase": "itinerary",
+        "description": "A planned route or list of places and times for a trip.",
+        "imageUrl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80",
+        "example": "Our itinerary includes two days in Boston and one day by the coast.",
+        "spanish": "itinerario",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/itinerary"
+      },
+      {
+        "id": "travel-vocab-luggage",
+        "phrase": "luggage",
+        "description": "The bags and cases that you take when you travel.",
+        "imageUrl": "/assets/cards/luggage.svg",
+        "example": "She left her luggage at the hotel before exploring the city.",
+        "spanish": "equipaje",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/luggage"
+      },
+      {
+        "id": "travel-vocab-layover",
+        "phrase": "layover",
+        "description": "A short stay between parts of a journey, especially between flights.",
+        "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80",
+        "example": "We had a three-hour layover in Atlanta.",
+        "spanish": "escala",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/layover"
+      },
+      {
+        "id": "travel-vocab-customs",
+        "phrase": "customs",
+        "description": "The place at an airport or border where officials check goods entering a country.",
+        "imageUrl": "https://images.unsplash.com/photo-1517999349371-c43520457b23?auto=format&fit=crop&w=900&q=80",
+        "example": "They asked us a few questions at customs.",
+        "spanish": "aduana",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/customs"
+      },
+      {
+        "id": "travel-vocab-scenery",
+        "phrase": "scenery",
+        "description": "The natural features of an area, such as mountains, forests, or rivers.",
+        "imageUrl": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80",
+        "example": "The train ride is famous for its beautiful scenery.",
+        "spanish": "paisaje",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/scenery"
+      },
+      {
+        "id": "travel-vocab-accommodation",
+        "phrase": "accommodation",
+        "description": "A place where people can stay, such as a hotel, apartment, or hostel.",
+        "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+        "example": "We booked our accommodation near the train station.",
+        "spanish": "alojamiento",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/accommodation"
+      }
+    ]
+  },
+  {
+    "id": "work-collocations",
+    "name": "Work Collocations",
+    "category": "Work",
+    "type": "Collocations",
+    "complexity": "B1-B2",
+    "description": "Common word partnerships for meetings, deadlines, and team communication.",
+    "cards": [
+      {
+        "id": "work-collocation-meet-deadline",
+        "phrase": "meet a deadline",
+        "description": "To finish a task by the agreed time or date.",
+        "imageUrl": "https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&fit=crop&w=900&q=80",
+        "example": "The design team worked late to meet the deadline.",
+        "spanish": "cumplir con una fecha límite",
+        "sourceUrl": "https://www.wordreference.com/es/translation.asp?tranword=deadline"
+      },
+      {
+        "id": "work-collocation-heavy-workload",
+        "phrase": "heavy workload",
+        "description": "A large amount of work that someone has to do.",
+        "imageUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80",
+        "example": "A heavy workload can make it harder to focus.",
+        "spanish": "carga de trabajo pesada",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/workload"
+      },
+      {
+        "id": "work-collocation-raise-concern",
+        "phrase": "raise a concern",
+        "description": "To mention a problem or worry so that people can discuss it.",
+        "imageUrl": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=80",
+        "example": "She raised a concern about the project timeline.",
+        "spanish": "plantear una preocupación",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/concern"
+      },
+      {
+        "id": "work-collocation-reach-agreement",
+        "phrase": "reach an agreement",
+        "description": "To successfully decide something with another person or group.",
+        "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80",
+        "example": "Both teams reached an agreement after a short meeting.",
+        "spanish": "llegar a un acuerdo",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/agreement"
+      },
+      {
+        "id": "work-collocation-clear-objective",
+        "phrase": "clear objective",
+        "description": "A goal that is easy to understand and measure.",
+        "imageUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80",
+        "example": "Every sprint should begin with a clear objective.",
+        "spanish": "objetivo claro",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/objective"
+      },
+      {
+        "id": "work-collocation-give-feedback",
+        "phrase": "give feedback",
+        "description": "To tell someone what you think about their work so they can improve it.",
+        "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80",
+        "example": "The manager gave helpful feedback after the presentation.",
+        "spanish": "dar retroalimentación",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/feedback"
+      }
+    ]
+  },
+  {
+    "id": "emotions-phrasal-verbs",
+    "name": "Emotions in Motion",
+    "category": "Emotions",
+    "type": "Phrasal Verbs",
+    "complexity": "B2-C1",
+    "description": "Phrasal verbs for emotional reactions, recovery, and social tension.",
+    "cards": [
+      {
+        "id": "emotion-phrasal-cheer-up",
+        "phrase": "cheer up",
+        "description": "To become happier, or to make someone feel happier.",
+        "imageUrl": "https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=900&q=80",
+        "example": "A walk outside helped him cheer up.",
+        "spanish": "animarse",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/cheer-up"
+      },
+      {
+        "id": "emotion-phrasal-calm-down",
+        "phrase": "calm down",
+        "description": "To stop feeling angry, excited, or nervous.",
+        "imageUrl": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=900&q=80",
+        "example": "Take a deep breath and calm down before replying.",
+        "spanish": "calmarse",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/calm-down"
+      },
+      {
+        "id": "emotion-phrasal-open-up",
+        "phrase": "open up",
+        "description": "To start talking more freely about your feelings or experiences.",
+        "imageUrl": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80",
+        "example": "He opened up about the pressure he had been feeling.",
+        "spanish": "abrirse emocionalmente",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/open-up"
+      },
+      {
+        "id": "emotion-phrasal-get-over",
+        "phrase": "get over",
+        "description": "To feel better after an illness, disappointment, or difficult experience.",
+        "imageUrl": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=900&q=80",
+        "example": "It took her months to get over the failure.",
+        "spanish": "superar",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/get-over"
+      },
+      {
+        "id": "emotion-phrasal-break-down",
+        "phrase": "break down",
+        "description": "To lose control of your emotions and start crying.",
+        "imageUrl": "https://images.unsplash.com/photo-1493836512294-502baa1986e2?auto=format&fit=crop&w=900&q=80",
+        "example": "He broke down when he heard the news.",
+        "spanish": "derrumbarse",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/break-down"
+      },
+      {
+        "id": "emotion-phrasal-bottle-up",
+        "phrase": "bottle up",
+        "description": "To hide feelings and not express them.",
+        "imageUrl": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=900&q=80",
+        "example": "Bottling up stress can make problems worse.",
+        "spanish": "reprimir",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/bottle-up"
+      }
+    ]
+  },
+  {
+    "id": "food-vocabulary",
+    "name": "Food and Cooking",
+    "category": "Food",
+    "type": "Vocabulary",
+    "complexity": "A2-B1",
+    "description": "Everyday food words for ingredients, cooking methods, and taste.",
+    "cards": [
+      {
+        "id": "food-vocab-ingredient",
+        "phrase": "ingredient",
+        "description": "One of the foods or substances used to make a dish.",
+        "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+        "example": "Fresh basil is the main ingredient in this sauce.",
+        "spanish": "ingrediente",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/ingredient"
+      },
+      {
+        "id": "food-vocab-recipe",
+        "phrase": "recipe",
+        "description": "A set of instructions for preparing a particular dish.",
+        "imageUrl": "https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=900&q=80",
+        "example": "This recipe takes only twenty minutes.",
+        "spanish": "receta",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/recipe"
+      },
+      {
+        "id": "food-vocab-flavour",
+        "phrase": "flavour",
+        "description": "The particular taste of a food or drink.",
+        "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80",
+        "example": "The soup has a rich, spicy flavour.",
+        "spanish": "sabor",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/flavour"
+      },
+      {
+        "id": "food-vocab-simmer",
+        "phrase": "simmer",
+        "description": "To cook liquid gently at a temperature just below boiling.",
+        "imageUrl": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=80",
+        "example": "Let the sauce simmer for ten minutes.",
+        "spanish": "cocer a fuego lento",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/simmer"
+      },
+      {
+        "id": "food-vocab-leftovers",
+        "phrase": "leftovers",
+        "description": "Food that remains after a meal has finished.",
+        "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80",
+        "example": "We had leftovers for lunch the next day.",
+        "spanish": "sobras",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/leftovers"
+      },
+      {
+        "id": "food-vocab-appetite",
+        "phrase": "appetite",
+        "description": "The feeling that you want to eat food.",
+        "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+        "example": "The long walk gave us a big appetite.",
+        "spanish": "apetito",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/appetite"
+      }
+    ]
+  },
+  {
+    "id": "health-collocations",
+    "name": "Health Collocations",
+    "category": "Health",
+    "type": "Collocations",
+    "complexity": "B1-B2",
+    "description": "Useful combinations for symptoms, habits, medical advice, and recovery.",
+    "cards": [
+      {
+        "id": "health-collocation-catch-cold",
+        "phrase": "catch a cold",
+        "description": "To become ill with a common infection that affects your nose and throat.",
+        "imageUrl": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=900&q=80",
+        "example": "I caught a cold after walking home in the rain.",
+        "spanish": "resfriarse",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/cold"
+      },
+      {
+        "id": "health-collocation-make-recovery",
+        "phrase": "make a recovery",
+        "description": "To become healthy again after illness or injury.",
+        "imageUrl": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80",
+        "example": "She made a quick recovery after the operation.",
+        "spanish": "recuperarse",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/recovery"
+      },
+      {
+        "id": "health-collocation-balanced-diet",
+        "phrase": "balanced diet",
+        "description": "A way of eating that includes the right amounts of different foods.",
+        "imageUrl": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80",
+        "example": "A balanced diet can improve your energy.",
+        "spanish": "dieta equilibrada",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/balanced"
+      },
+      {
+        "id": "health-collocation-regular-exercise",
+        "phrase": "regular exercise",
+        "description": "Physical activity that you do often as part of your routine.",
+        "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80",
+        "example": "Regular exercise helps reduce stress.",
+        "spanish": "ejercicio regular",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/exercise"
+      },
+      {
+        "id": "health-collocation-seek-treatment",
+        "phrase": "seek treatment",
+        "description": "To try to get medical help for a health problem.",
+        "imageUrl": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=80",
+        "example": "You should seek treatment if the pain continues.",
+        "spanish": "buscar tratamiento",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/treatment"
+      },
+      {
+        "id": "health-collocation-feel-dizzy",
+        "phrase": "feel dizzy",
+        "description": "To feel as if everything is turning around and you might fall.",
+        "imageUrl": "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=900&q=80",
+        "example": "I felt dizzy after standing up too quickly.",
+        "spanish": "sentirse mareado",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/dizzy"
+      }
+    ]
+  },
+  {
+    "id": "technology-phrasal-verbs",
+    "name": "Tech Phrasal Verbs",
+    "category": "Technology",
+    "type": "Phrasal Verbs",
+    "complexity": "B1-B2",
+    "description": "Phrasal verbs for devices, accounts, files, and everyday troubleshooting.",
+    "cards": [
+      {
+        "id": "tech-phrasal-log-in",
+        "phrase": "log in",
+        "description": "To connect to a computer system by entering your name and password.",
+        "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+        "example": "Log in with your email address.",
+        "spanish": "iniciar sesion",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/log-in"
+      },
+      {
+        "id": "tech-phrasal-back-up",
+        "phrase": "back up",
+        "description": "To make an extra copy of computer information.",
+        "imageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80",
+        "example": "Back up your files before updating the laptop.",
+        "spanish": "hacer una copia de seguridad",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/back-up"
+      },
+      {
+        "id": "tech-phrasal-set-up",
+        "phrase": "set up",
+        "description": "To prepare equipment or software so it is ready to use.",
+        "imageUrl": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80",
+        "example": "Can you set up the new printer?",
+        "spanish": "configurar",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/set-up"
+      },
+      {
+        "id": "tech-phrasal-scroll-down",
+        "phrase": "scroll down",
+        "description": "To move text or images on a screen so you can see lower content.",
+        "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80",
+        "example": "Scroll down to see the comments.",
+        "spanish": "desplazarse hacia abajo",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/scroll"
+      },
+      {
+        "id": "tech-phrasal-plug-in",
+        "phrase": "plug in",
+        "description": "To connect a piece of equipment to an electricity supply or another device.",
+        "imageUrl": "https://images.unsplash.com/photo-1581091870622-1e7e2e2f9794?auto=format&fit=crop&w=900&q=80",
+        "example": "Plug in the charger before the battery dies.",
+        "spanish": "enchufar",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/plug-in"
+      },
+      {
+        "id": "tech-phrasal-shut-down",
+        "phrase": "shut down",
+        "description": "To turn off a computer or machine completely.",
+        "imageUrl": "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=900&q=80",
+        "example": "Shut down the computer before leaving.",
+        "spanish": "apagar",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/shut-down"
+      }
+    ]
+  },
+  {
+    "id": "environment-vocabulary",
+    "name": "Environment Basics",
+    "category": "Environment",
+    "type": "Vocabulary",
+    "complexity": "B1-B2",
+    "description": "Words for nature, climate, pollution, and sustainability.",
+    "cards": [
+      {
+        "id": "environment-vocab-wildlife",
+        "phrase": "wildlife",
+        "description": "Animals and plants that live naturally in an area.",
+        "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80",
+        "example": "The park protects local wildlife.",
+        "spanish": "vida silvestre",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/wildlife"
+      },
+      {
+        "id": "environment-vocab-pollution",
+        "phrase": "pollution",
+        "description": "Damage caused to air, water, or land by harmful substances.",
+        "imageUrl": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80",
+        "example": "Air pollution is a serious problem in many cities.",
+        "spanish": "contaminacion",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/pollution"
+      },
+      {
+        "id": "environment-vocab-habitat",
+        "phrase": "habitat",
+        "description": "The natural environment where an animal or plant usually lives.",
+        "imageUrl": "https://images.unsplash.com/photo-1473773508845-188df298d2d1?auto=format&fit=crop&w=900&q=80",
+        "example": "Wetlands are an important habitat for birds.",
+        "spanish": "habitat",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/habitat"
+      },
+      {
+        "id": "environment-vocab-recycle",
+        "phrase": "recycle",
+        "description": "To use waste material again in order to make something new.",
+        "imageUrl": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=900&q=80",
+        "example": "We recycle paper, glass, and plastic.",
+        "spanish": "reciclar",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/recycle"
+      },
+      {
+        "id": "environment-vocab-drought",
+        "phrase": "drought",
+        "description": "A long period when there is little or no rain.",
+        "imageUrl": "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=80",
+        "example": "The drought damaged many farms.",
+        "spanish": "sequia",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/drought"
+      },
+      {
+        "id": "environment-vocab-renewable",
+        "phrase": "renewable",
+        "description": "Able to be replaced naturally and not used up permanently.",
+        "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80",
+        "example": "Solar power is a renewable energy source.",
+        "spanish": "renovable",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/renewable"
+      }
+    ]
+  },
+  {
+    "id": "academic-collocations",
+    "name": "Academic Collocations",
+    "category": "Study",
+    "type": "Collocations",
+    "complexity": "B2-C1",
+    "description": "Common academic word partnerships for essays, research, and presentations.",
+    "cards": [
+      {
+        "id": "academic-collocation-conduct-research",
+        "phrase": "conduct research",
+        "description": "To organize and carry out a careful study of a subject.",
+        "imageUrl": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=80",
+        "example": "The team conducted research into language learning habits.",
+        "spanish": "realizar investigacion",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/research"
+      },
+      {
+        "id": "academic-collocation-draw-conclusion",
+        "phrase": "draw a conclusion",
+        "description": "To decide something after considering the evidence.",
+        "imageUrl": "https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=900&q=80",
+        "example": "It is too early to draw a conclusion from the data.",
+        "spanish": "sacar una conclusion",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/conclusion"
+      },
+      {
+        "id": "academic-collocation-strong-evidence",
+        "phrase": "strong evidence",
+        "description": "Information that gives powerful support to an idea or claim.",
+        "imageUrl": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80",
+        "example": "The report provides strong evidence for the theory.",
+        "spanish": "evidencia solida",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/evidence"
+      },
+      {
+        "id": "academic-collocation-critical-thinking",
+        "phrase": "critical thinking",
+        "description": "The process of analyzing information carefully before forming an opinion.",
+        "imageUrl": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80",
+        "example": "The course develops critical thinking skills.",
+        "spanish": "pensamiento critico",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/critical-thinking"
+      },
+      {
+        "id": "academic-collocation-submit-assignment",
+        "phrase": "submit an assignment",
+        "description": "To give a piece of school or university work to a teacher.",
+        "imageUrl": "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&q=80",
+        "example": "You must submit the assignment by Friday.",
+        "spanish": "entregar una tarea",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/assignment"
+      },
+      {
+        "id": "academic-collocation-reliable-source",
+        "phrase": "reliable source",
+        "description": "A place or person that provides information you can trust.",
+        "imageUrl": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=80",
+        "example": "Use a reliable source when you cite statistics.",
+        "spanish": "fuente confiable",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/reliable"
+      }
+    ]
+  },
+  {
+    "id": "money-phrasal-verbs",
+    "name": "Money Phrasal Verbs",
+    "category": "Money",
+    "type": "Phrasal Verbs",
+    "complexity": "B1-B2",
+    "description": "Phrasal verbs for saving, spending, paying, and financial planning.",
+    "cards": [
+      {
+        "id": "money-phrasal-save-up",
+        "phrase": "save up",
+        "description": "To keep money so you can buy something in the future.",
+        "imageUrl": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80",
+        "example": "They are saving up for a new car.",
+        "spanish": "ahorrar",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/save-up"
+      },
+      {
+        "id": "money-phrasal-pay-off",
+        "phrase": "pay off",
+        "description": "To pay all the money that you owe.",
+        "imageUrl": "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&w=900&q=80",
+        "example": "She finally paid off her student loan.",
+        "spanish": "liquidar una deuda",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/pay-off"
+      },
+      {
+        "id": "money-phrasal-cut-back",
+        "phrase": "cut back",
+        "description": "To spend less money or use less of something.",
+        "imageUrl": "https://images.unsplash.com/photo-1554224154-22dec7ec8818?auto=format&fit=crop&w=900&q=80",
+        "example": "We need to cut back on eating out.",
+        "spanish": "reducir gastos",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/cut-back"
+      },
+      {
+        "id": "money-phrasal-splash-out",
+        "phrase": "splash out",
+        "description": "To spend a lot of money on something enjoyable.",
+        "imageUrl": "https://images.unsplash.com/photo-1518458028785-8fbcd101ebb9?auto=format&fit=crop&w=900&q=80",
+        "example": "They splashed out on a weekend at a nice hotel.",
+        "spanish": "darse un lujo",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/splash-out"
+      },
+      {
+        "id": "money-phrasal-chip-in",
+        "phrase": "chip in",
+        "description": "To give some money so several people can pay for something together.",
+        "imageUrl": "https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=900&q=80",
+        "example": "Everyone chipped in for the birthday gift.",
+        "spanish": "cooperar con dinero",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/chip-in"
+      },
+      {
+        "id": "money-phrasal-run-up",
+        "phrase": "run up",
+        "description": "To create a large debt or bill.",
+        "imageUrl": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=80",
+        "example": "He ran up a huge phone bill abroad.",
+        "spanish": "acumular una deuda",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/run-up"
+      }
+    ]
+  },
+  {
+    "id": "social-life-vocabulary",
+    "name": "Social Life",
+    "category": "Relationships",
+    "type": "Vocabulary",
+    "complexity": "A2-B1",
+    "description": "Words for invitations, plans, friendship, and social situations.",
+    "cards": [
+      {
+        "id": "social-vocab-invitation",
+        "phrase": "invitation",
+        "description": "A request asking someone to go to an event or do something.",
+        "imageUrl": "https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=900&q=80",
+        "example": "We received an invitation to their wedding.",
+        "spanish": "invitacion",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/invitation"
+      },
+      {
+        "id": "social-vocab-gathering",
+        "phrase": "gathering",
+        "description": "A meeting of people for a particular purpose.",
+        "imageUrl": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80",
+        "example": "The family gathering lasted all afternoon.",
+        "spanish": "reunion",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/gathering"
+      },
+      {
+        "id": "social-vocab-acquaintance",
+        "phrase": "acquaintance",
+        "description": "A person you know, but not very well.",
+        "imageUrl": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80",
+        "example": "He is an acquaintance from my old office.",
+        "spanish": "conocido",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/acquaintance"
+      },
+      {
+        "id": "social-vocab-host",
+        "phrase": "host",
+        "description": "A person who receives or entertains guests.",
+        "imageUrl": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80",
+        "example": "The host welcomed everyone at the door.",
+        "spanish": "anfitrion",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/host"
+      },
+      {
+        "id": "social-vocab-guest",
+        "phrase": "guest",
+        "description": "A person invited to visit someone's home or attend an event.",
+        "imageUrl": "https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=900&q=80",
+        "example": "Each guest brought something to share.",
+        "spanish": "invitado",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/guest"
+      },
+      {
+        "id": "social-vocab-conversation",
+        "phrase": "conversation",
+        "description": "A talk between two or more people.",
+        "imageUrl": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80",
+        "example": "We had a long conversation about travel.",
+        "spanish": "conversacion",
+        "sourceUrl": "https://dictionary.cambridge.org/dictionary/english/conversation"
+      }
+    ]
+  }
+]

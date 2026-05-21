@@ -1,0 +1,57 @@
+<section class="page-header">
+  <div>
+    <p class="eyebrow">Deck library</p>
+    <h1 class="page-title">Choose a deck before studying</h1>
+    <p class="lede">Each deck has up to 20 cards grouped by semantic theme and linguistic type. Progress is saved in SQLite through the API.</p>
+  </div>
+
+  <div class="toolbar">
+    <p-select
+      [ngModel]="selectedType()"
+      (ngModelChange)="selectedType.set($event)"
+      [options]="typeFilterOptions"
+      optionLabel="label"
+      optionValue="value"
+      ariaLabel="Filter by type"
+    />
+  </div>
+</section>
+
+@if (loading()) {
+  <div class="empty-state">Loading decks...</div>
+} @else {
+  <section class="deck-grid">
+    @for (deck of decks(); track deck.id) {
+      <article class="deck-card">
+        <div>
+          <div class="deck-card-header">
+            <div>
+              <h2 class="deck-title">{{ deck.name }}</h2>
+              <p class="text-muted">{{ deck.description }}</p>
+            </div>
+            <p-tag [value]="deck.complexity" severity="info" />
+          </div>
+
+          <div class="meta-row">
+            <p-tag [value]="deck.category" />
+            <p-tag [value]="deck.type" severity="secondary" />
+            <p-tag [value]="deck.cardCount + ' cards'" severity="contrast" />
+          </div>
+
+          <p-progressbar [value]="memorizedPercent(deck.progress.total, deck.progress.easy)" [showValue]="true" />
+
+          <div class="progress-list">
+            <div class="progress-line"><span>Easy</span><strong>{{ deck.progress.easy }}</strong></div>
+            <div class="progress-line"><span>More or less</span><strong>{{ deck.progress.medium }}</strong></div>
+            <div class="progress-line"><span>Hard</span><strong>{{ deck.progress.hard }}</strong></div>
+            <div class="progress-line"><span>Unreviewed</span><strong>{{ deck.progress.unreviewed }}</strong></div>
+          </div>
+        </div>
+
+        <div class="deck-actions">
+          <p-button label="Open deck" icon="pi pi-arrow-right" iconPos="right" [routerLink]="['/decks', deck.id]" />
+        </div>
+      </article>
+    }
+  </section>
+}

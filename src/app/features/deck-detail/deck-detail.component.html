@@ -1,0 +1,72 @@
+@if (loading()) {
+  <div class="empty-state">Loading deck...</div>
+} @else if (deck(); as deck) {
+  <section class="page-header">
+    <div>
+      <p class="eyebrow">{{ deck.category }} &middot; {{ deck.type }}</p>
+      <h1 class="page-title">{{ deck.name }}</h1>
+      <p class="lede">{{ deck.description }}</p>
+    </div>
+
+    <div class="toolbar">
+      <p-button label="Back" icon="pi pi-arrow-left" severity="secondary" routerLink="/" />
+      <p-button label="Reset progress" icon="pi pi-undo" severity="danger" [outlined]="true" (click)="openResetDialog()" />
+      <p-button label="Start study" icon="pi pi-play" [routerLink]="['/decks', deck.id, 'study']" />
+    </div>
+  </section>
+
+  <section class="detail-layout">
+    <div class="panel">
+      <h2 class="deck-title">Cards in this deck</h2>
+      <div class="card-list">
+        @for (card of deck.cards; track card.id) {
+          <div class="card-list-item">
+            <div>
+              <strong>{{ card.phrase }}</strong>
+              <div class="text-muted">{{ card.description }}</div>
+            </div>
+            <p-tag [value]="card.progress.difficulty ?? 'NEW'" />
+          </div>
+        }
+      </div>
+    </div>
+
+    <aside class="panel">
+      <h2 class="deck-title">Progress</h2>
+      <p-progressbar [value]="memorizedPercent()" />
+      <div class="metric-grid">
+        <div class="metric">
+          <span class="metric-value">{{ deck.progress.easy }}</span>
+          <span class="metric-label">Easy</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">{{ deck.progress.medium }}</span>
+          <span class="metric-label">More or less</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">{{ deck.progress.hard }}</span>
+          <span class="metric-label">Hard</span>
+        </div>
+      </div>
+      <p class="text-muted">{{ deck.progress.due }} cards are due today.</p>
+    </aside>
+  </section>
+
+  <p-dialog
+    header="Reset deck progress"
+    [visible]="resetDialogVisible()"
+    [modal]="true"
+    [closable]="!resetting()"
+    styleClass="reset-dialog"
+    (visibleChange)="resetDialogVisible.set($event)"
+  >
+    <p>
+      This will remove every review, difficulty choice, interval, and due date for {{ deck.name }}.
+      The deck will look as if it has never been studied.
+    </p>
+    <ng-template pTemplate="footer">
+      <p-button label="Cancel" icon="pi pi-times" severity="secondary" [disabled]="resetting()" (click)="closeResetDialog()" />
+      <p-button label="Reset pack" icon="pi pi-undo" severity="danger" [loading]="resetting()" (click)="resetProgress()" />
+    </ng-template>
+  </p-dialog>
+}
